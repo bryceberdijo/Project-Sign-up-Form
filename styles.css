@@ -40,7 +40,7 @@ span {
 .card-body {
     position: absolute;
     box-sizing: border-box;
-    height: 100px;
+    height: 122px;
     width: 100%;
     background-color: rgb(0, 0, 0, 0.5);
     top: 20%;
@@ -51,7 +51,7 @@ span {
     justify-content: center;
 }
 
-#Logo {
+#logo {
     box-sizing: border-box;
     height: 100px;
     width: auto;
