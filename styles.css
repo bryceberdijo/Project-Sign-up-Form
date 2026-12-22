@@ -1,6 +1,6 @@
 @font-face {
     font-family: "odin";
-    src: url(fonts/Norse.woff2);
+    src: url(fonts/Norsebold.woff2);
 }
 
 body, html {
@@ -20,21 +20,24 @@ h1 {
     width: 1069px;
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
+    align-self: flex-start;
 }
 
 span {
     height: 100%;
     width: auto;
-    position: absolute;
+    position: relative;
+    margin: 0;
+    padding: 0;
 }
 
 #Side-Image {
     position: relative;
     height: 100vh;
-    width: auto;
+    width: 397px;
     margin: 0;
     padding: 0;
+    object-fit: cover;
 }
 
 .card-body {
@@ -49,11 +52,43 @@ span {
     display: flex;
     align-items: center;
     justify-content: center;
+    font-size: 80px;
 }
 
 #logo {
     box-sizing: border-box;
     height: 100px;
     width: auto;
-    
+}
+
+.CitationOfImage {
+    position: absolute;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 10px;
+    bottom: 3px;
+    left: 30%;
+}
+
+a {
+    text-decoration: underline;
+    color: white;
+}
+
+.signing-Area {
+    display: flex;
+    height: 100vh;
+    width: 100%;
+    background-color: #f9fafb;
+    flex-direction: column;
+    justify-content: baseline;
+    padding-left: 35px;
+}
+
+.description {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    font-weight:700;
+    color: black;
+    margin-top: 20%;
 }
