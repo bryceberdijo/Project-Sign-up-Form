@@ -3,6 +3,57 @@
     src: url(fonts/Norse.woff2);
 }
 
+body, html {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
 h1 {
-    font-family: "odin", Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-family: "odin", sans-serif;
+}
+
+.MainContainedForm {
+    height: 100vh;
+    width: 1069px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+span {
+    height: 100%;
+    width: auto;
+    position: absolute;
+}
+
+#Side-Image {
+    position: relative;
+    height: 100vh;
+    width: auto;
+    margin: 0;
+    padding: 0;
+}
+
+.card-body {
+    position: absolute;
+    box-sizing: border-box;
+    height: 100px;
+    width: 100%;
+    background-color: rgb(0, 0, 0, 0.5);
+    top: 20%;
+    color: white;
+    font-family: "odin", sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#Logo {
+    box-sizing: border-box;
+    height: 100px;
+    width: auto;
+    
 }
