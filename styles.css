@@ -169,3 +169,17 @@ input:focus {
 input:user-invalid {
     border: 1px solid red;
 }
+
+button {
+    background-color: #596D48;
+    border: #596D48;
+    margin-top: 27px;
+    margin-left: 35px;
+    height: 40px;
+    width: 173px;
+    border-radius: 6px;
+    box-shadow: 1px 1px 3px rgb(180, 180, 180);
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+}
