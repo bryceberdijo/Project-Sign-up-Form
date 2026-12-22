@@ -1,0 +1,8 @@
+@font-face {
+    font-family: "odin";
+    src: url(fonts/Norse.woff2);
+}
+
+h1 {
+    font-family: "odin", Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
